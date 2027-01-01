@@ -1,0 +1,142 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Exercise law at the largest American put premium near expiry",
+  "description": "Fix positive volatility and interest rate, and an American put whose positive strike equals the initial stock price. Consider all models whose discounted stock is a nonnegative càdlàg martingale, under the usual conditions, with the Black–Scholes law at every date up to maturity. As maturity T tends to zero, the largest early exercise premium, divided by the interest on the strike, tends to an explicit constant between 0.40030837 and 0.40030838. For models and stopping times τ with gains within o(T) of the supremum as T → 0, the distribution functions of τ/T, counting only strictly in-the-money exercises before T, converge uniformly on [0, 1] to one limit. The constant is its integral over [0, 1]. It is also the largest value of a stopping problem for martingales with the one-time laws of Brownian motion, where the distance to the limiting law is at most a constant times the square root of the lost reward. Lean proves all five main theorems with no cited hypothesis. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/universal-exercise-law-american-puts-near-expiry",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "American put option",
+    "early exercise premium",
+    "martingale",
+    "optimal stopping",
+    "q-fin.MF",
+    "math.PR",
+    "MSC 2020: 91G20",
+    "MSC 2020: 60G44",
+    "MSC 2020: 60G40",
+    "MSC 2020: 49Q22"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25867183",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/universal-exercise-law-american-puts-near-expiry",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1214/aoms/1177700153",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1404.0999",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1604.02269",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1711.06466",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.26498",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2510.05463",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2006.10478",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1214/16-aap1191",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1701.06231",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1810.10048",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2310.14473",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2503.13328",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2512.17791",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2603.19984",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2611.30980",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2611.38922",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1002/fut.21961",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1137/s0036141003437708",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://moya.bus.miami.edu/~tsu/timevalue.pdf",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25233825",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

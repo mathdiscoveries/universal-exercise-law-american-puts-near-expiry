@@ -1,0 +1,306 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Exercise law at the largest American put premium near expiry"
+  description: "Fix positive volatility and interest rate, and an American put whose positive strike equals the initial stock price. Consider all models whose discounted stock is a nonnegative càdlàg martingale, under the usual conditions, with the Black–Scholes law at every date up to maturity. As maturity T tends to zero, the largest early exercise premium, divided by the interest on the strike, tends to an explicit constant between 0.40030837 and 0.40030838. For models and stopping times τ with gains within o(T) of the supremum as T → 0, the distribution functions of τ/T, counting only strictly in-the-money exercises before T, converge uniformly on [0, 1] to one limit. The constant is its integral over [0, 1]. It is also the largest value of a stopping problem for martingales with the one-time laws of Brownian motion, where the distance to the limiting law is at most a constant times the square root of the lost reward. Lean proves all five main theorems with no cited hypothesis. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/universal-exercise-law-american-puts-near-expiry"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["q-fin.MF", "math.PR"]
+  msc2020: ["91G20", "60G44", "60G40", "49Q22"]
+
+sources:
+  - title: "Exercise law at the largest American put premium near expiry"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25867183"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25867183"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/universal-exercise-law-american-puts-near-expiry."
+  - title: "The Existence of Probability Measures with Given Marginals"
+    authors:
+      - "Volker Strassen"
+    id: "https://doi.org/10.1214/aoms/1177700153"
+    type: paper
+    location: "Annals of Mathematical Statistics 36 (1965)"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Martingale coupling theorem, as quoted in Leskelä and Vihola, Theorem 1.1. The 1965 paper itself was not read. The written proof uses the theorem in Section 3, in the construction behind `gaussian_optimal_value`, `gaussian_sharp_stability` and `calibrated_upper_exercise_law`. Lean proves the step that is needed, `strassen_kernel`, by an argument of its own: two finite measures on the line with finite first moments, equal masses, equal means and ordered call functions are linked by a martingale kernel. The proof maximises an integral over a compact set of couplings. The converse and the theorem in higher dimensions are not proved."
+  - title: "Conditional convex orders and measurable martingale couplings"
+    authors:
+      - "Lasse Leskelä"
+      - "Matti Vihola"
+    id: "https://arxiv.org/abs/1404.0999"
+    type: paper
+    location: "arXiv:1404.0999"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Theorem 1.1 there states Strassen's martingale coupling theorem, which the written proof uses in Section 3, in the construction behind `gaussian_optimal_value`, `gaussian_sharp_stability` and `calibrated_upper_exercise_law`. Lean proves the step that is needed, `strassen_kernel`, by an argument of its own. It is the direction from the convex order to the coupling, for two finite measures on the line with finite first moments, equal masses, equal means and ordered call functions. The converse, higher dimensions and the part on the increasing convex order are not proved. Theorem 1.3 there, on measurable families of couplings, is not proved or used."
+  - title: "On the value of being American"
+    authors:
+      - "David Hobson"
+      - "Anthony Neuberger"
+    id: "https://arxiv.org/abs/1604.02269"
+    type: paper
+    location: "arXiv:1604.02269, Section 5.3"
+    relationship: background
+    author_endorsement: n/a
+    note: "Upper bounds for American options in models calibrated to European prices. The continuous-time example has another payoff. Read in part."
+  - title: "Bounds on the American Option"
+    authors:
+      - "Anthony Neuberger"
+    id: "Neuberger, Warwick Business School, 2007"
+    type: paper
+    location: "Working paper, Warwick Business School, 2007"
+    relationship: background
+    author_endorsement: n/a
+    note: "Bounds on American options from European prices. Read in part."
+  - title: "Robust bounds for the American Put"
+    authors:
+      - "David Hobson"
+      - "Dominykas Norgilas"
+    id: "https://arxiv.org/abs/1711.06466"
+    type: paper
+    location: "arXiv:1711.06466"
+    relationship: background
+    author_endorsement: n/a
+    note: "The put is exercised at one of two dates."
+  - title: "Sharp upper bounds for Bermudan puts from European option smiles"
+    authors:
+      - "Sven Karbach"
+    id: "https://arxiv.org/abs/2612.26498"
+    type: paper
+    location: "arXiv:2612.26498"
+    relationship: background
+    author_endorsement: n/a
+    note: "Finitely many exercise dates."
+  - title: "Robust Pricing and Hedging of American Options in Continuous Time"
+    authors:
+      - "Ivan Guo"
+      - "Jan Obłój"
+    id: "https://arxiv.org/abs/2510.05463"
+    type: paper
+    location: "arXiv:2510.05463"
+    relationship: background
+    author_endorsement: n/a
+    note: "Robust pricing and hedging duality in continuous time."
+  - title: "Shadow martingales – a stochastic mass transport approach to the peacock problem"
+    authors:
+      - "Martin Brückerhoff"
+      - "Martin Huesmann"
+      - "Nicolas Juillet"
+    id: "https://arxiv.org/abs/2006.10478"
+    type: paper
+    location: "arXiv:2006.10478"
+    relationship: background
+    author_endorsement: n/a
+    note: "Unique solutions of continuous-time martingale transport problems for a fixed parametrization of the initial law. Read in part."
+  - title: "Optimal Skorokhod embedding given full marginals and Azéma–Yor peacocks"
+    authors:
+      - "Sigrid Källblad"
+      - "Xiaolu Tan"
+      - "Nizar Touzi"
+    id: "https://doi.org/10.1214/16-aap1191"
+    type: paper
+    location: "Annals of Applied Probability 27 (2017)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Optimal embedding with every one-time law prescribed. The solved case rewards the maximum of the process. Read in part, as arXiv:1503.00500."
+  - title: "The American put option close to expiry"
+    authors:
+      - "Roland Mallier"
+      - "Ghada Alobaidi"
+    id: "Acta Math. Univ. Comenianae 73(2), 161-174, 2004"
+    type: paper
+    location: "Acta Math. Univ. Comenianae 73(2) (2004), 161–174"
+    relationship: background
+    author_endorsement: n/a
+    note: "Expansions near expiry in one Black–Scholes model."
+  - title: "Martingale optimal transport with stopping"
+    authors:
+      - "Erhan Bayraktar"
+      - "Alexander Cox"
+      - "Yavor Stoev"
+    id: "https://arxiv.org/abs/1701.06231"
+    type: paper
+    location: "arXiv:1701.06231"
+    relationship: background
+    author_endorsement: n/a
+    note: "Only the terminal law is fixed, and the payoff does not depend on time."
+  - title: "On the Root solution to the Skorokhod embedding problem given full marginals"
+    authors:
+      - "Alexandre Richard"
+      - "Xiaolu Tan"
+      - "Nizar Touzi"
+    id: "https://arxiv.org/abs/1810.10048"
+    type: paper
+    location: "arXiv:1810.10048"
+    relationship: background
+    author_endorsement: n/a
+    note: "Root embedding with every one-time law prescribed. Abstract and opening sections read."
+  - title: "Optimal exercise decision of American options under model uncertainty"
+    authors:
+      - "Tongseok Lim"
+    id: "https://arxiv.org/abs/2310.14473"
+    type: paper
+    location: "arXiv:2310.14473"
+    relationship: background
+    author_endorsement: n/a
+    note: "Two exercise dates."
+  - title: "Model-independent upper bounds for the prices of Bermudan options with convex payoffs"
+    authors:
+      - "David Hobson"
+      - "Dominykas Norgilas"
+    id: "https://arxiv.org/abs/2503.13328"
+    type: paper
+    location: "arXiv:2503.13328"
+    relationship: background
+    author_endorsement: n/a
+    note: "Two possible exercise dates."
+  - title: "Near-Maturity Asymptotics of Critical Prices of American Put Options under Exponential Lévy Models"
+    authors:
+      - "José E. Figueroa-López"
+      - "Ruoting Gong"
+    id: "https://arxiv.org/abs/2512.17791"
+    type: paper
+    location: "arXiv:2512.17791"
+    relationship: background
+    author_endorsement: n/a
+    note: "Exercise boundary near maturity in a fixed exponential Lévy model."
+  - title: "If Not Now, Then When? Model Risk in the Optimal Exercise of American Options"
+    authors:
+      - "Luna Rigby"
+      - "Rüdiger Frey"
+      - "Erik Schlögl"
+    id: "https://arxiv.org/abs/2603.19984"
+    type: paper
+    location: "arXiv:2603.19984"
+    relationship: background
+    author_endorsement: n/a
+    note: "Numerical study of misspecified models."
+  - title: "Robust bounds for American fixed-strike lookback puts"
+    authors:
+      - "Yongqing Xu"
+    id: "https://arxiv.org/abs/2611.30980"
+    type: paper
+    location: "arXiv:2611.30980"
+    relationship: background
+    author_endorsement: n/a
+    note: "Finitely many prescribed laws and a lookback payoff."
+  - title: "Constructive Model-Free Lower Bound for Bermudan Options"
+    authors:
+      - "Timur Misirpashayev"
+    id: "https://arxiv.org/abs/2611.38922"
+    type: paper
+    location: "arXiv:2611.38922"
+    relationship: background
+    author_endorsement: n/a
+    note: "Lower bounds for finitely many exercise dates."
+  - title: "Robust upper bounds for American put options"
+    authors:
+      - "Ye Du"
+      - "Shan Xue"
+      - "Yanchu Liu"
+    id: "https://doi.org/10.1002/fut.21961"
+    type: paper
+    location: "Journal of Futures Markets 39"
+    relationship: background
+    author_endorsement: n/a
+    note: "Price bounds from regret minimization. Abstract read."
+  - title: "A Mathematical Analysis of the Optimal Exercise Boundary for American Put Options"
+    authors:
+      - "Xinfu Chen"
+      - "John Chadam"
+    id: "https://doi.org/10.1137/s0036141003437708"
+    type: paper
+    location: "SIAM Journal on Mathematical Analysis 38 (2007)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proved expansions of the exercise boundary near expiry in one Black–Scholes model. Abstract and introduction read."
+  - title: "Model-free boundaries of option time value and early exercise premium"
+    authors:
+      - "Tie Su"
+      - "Jingjing Zhang"
+    id: "https://moya.bus.miami.edu/~tsu/timevalue.pdf"
+    type: paper
+    location: "Working paper, July 2009"
+    relationship: background
+    author_endorsement: n/a
+    note: "The early exercise premium of a put is at most the discounted interest on the strike. Read in full."
+  - title: "Backward Monge martingales and the value of history: Exact calibration, dynamic decisions and sharp exercise bounds"
+    authors:
+      - "Zhouding Liu"
+    id: "https://doi.org/10.5281/zenodo.25233825"
+    type: paper
+    location: "Zenodo, doi:10.5281/zenodo.25233825"
+    relationship: background
+    author_endorsement: n/a
+    note: "Finitely many dates. The gap between the upper price over all models and over Markov models. Read in part."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "AmericanPutPremiumCalibratedNearExpiry"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "AmericanPutPremiumCalibratedNearExpiry/Verify.lean"
+  sanity_file: "AmericanPutPremiumCalibratedNearExpiry/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 5
+  exact_claims: 10
+  total_claims: 10
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All five compared theorems of Challenge.lean are proved in the library with no cited hypothesis. Strassen's coupling theorem is proved on the line for finite measures with finite first moments. The sorry count is for the library and Solution.lean. Challenge.lean holds the five statements with placeholders for the proofs."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "The Lean kernel checks the proofs. Verify.lean prints the axioms of the public theorems."
+      prompting_notes: "The model wrote the statements, the proofs and the documentation from a written proof."
+  spend_usd: "not tracked"
+  notes: "The human author built and operates the automated workflow and decides on releases, without writing or refereeing the proofs. Automated AI systems handled mathematical discovery, Lean 4 formalization and documentation. The Lean 4 kernel checked the proofs in the library, and Verify.lean printed the axioms of the public theorems. Challenge.lean holds the statements with placeholders for the proofs. No human mathematician has yet refereed the proof. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "Almost every path is càdlàg, and the law at time 0 replaces a pointwise starting value, so the martingale starts at 0, or the stock at K, almost surely. The filtration is Mathlib's, and the usual conditions are stated explicitly. A stop at infinity is the top element of WithTop. The parameters (a, b, c) are the chosen solution of three equations in a small cube, and a theorem proves that there is exactly one."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "AmericanPutPremiumCalibratedNearExpiry"
+  theorems:
+    - name: "switch_equations_unique_root"
+      informal: "The three equations for (a, b, c) have exactly one solution in the closed cube of radius 10⁻¹¹ in the maximum norm around the printed centre, and switchPoint is that solution."
+    - name: "exercise_law_well_defined"
+      informal: "For 0 ≤ u ≤ a the tangency equation has exactly one root above 1. The time change t is a strictly decreasing bijection from [0, a] to [1, S]. The exercise law F satisfies its three formulas and is continuous and nondecreasing on [0, 1], with F(0) = 0 and F(1) = 1/2."
+    - name: "gaussian_optimal_value"
+      informal: "Over all càdlàg martingales on [0, 1] with law N(0, t) at every time t, with filtrations satisfying the usual conditions, and all stopping times from which the martingale stays nonpositive up to time 1 when they are finite, the reward E[(1 - ρ)⁺] has the maximum C, where an infinite stop earns zero. C is the integral of F over [0, 1] and lies strictly between 0.40030837 and 0.40030838. Some maximiser stops with distribution function F."
+    - name: "gaussian_sharp_stability"
+      informal: "For the same pairs with reward J, the distribution function of the stop is within A √(C - J) of F on [0, 1], with one constant A. No power of C - J above 1/2 admits a uniform constant. Every maximiser stops with distribution function F on [0, 1] and never stops with probability 1/2."
+    - name: "calibrated_upper_exercise_law"
+      informal: "For σ, r, K > 0 and small T, the largest calibrated premium divided by r K T is within A √T of C. For the same small positive T and every calibrated model and stopping time τ, the function s ↦ P(τ ≤ T s, τ < T, X_τ < K e^{-rτ}), with X the discounted stock price, is within A √((largest premium - gain) / (r K T) + √T) of F on [0, 1]. As T tends to 0 the largest premium divided by the interest K (1 - e^{-rT}) tends to C. For maturities T_n > 0 tending to 0 and gains within o(T_n) of the largest premium, these functions tend to F uniformly on [0, 1], and the probability of no counted exercise tends to 1/2."

@@ -1,0 +1,62 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": "AmericanPutPremiumCalibratedNearExpiry/fidelity-packet-record.json",
+      "source_sha256": "72bad08658008fc6844ad52f32ca5508a416d534c62aee8ca3462ae9dd32a18a",
+      "source_lines": 262,
+      "reader_sha256": "c52a0580a8bb58468ab985a83b9c5a1ad854583144caeaac30159781d3b07024",
+      "reader_lines": 257,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "AmericanPutPremiumCalibratedNearExpiry/fidelity.json",
+      "source_sha256": "15277f446aad360491231d28b6ad871623bf9b9fd6a91d9a645034a8a1e6d2b4",
+      "source_lines": 663,
+      "reader_sha256": "1e473a836fa714d7454f383e68106c20e2f30627a5214ca4b60efed373375f8d",
+      "reader_lines": 645,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "AmericanPutPremiumCalibratedNearExpiry/receipt.json",
+      "source_sha256": "7559a95c3216890d7ffe02add839aca2ee086de82bf4cba9f4a85ff877ecd443",
+      "source_lines": 8386,
+      "reader_sha256": "49da847726a83875f8fcd2743b4eb9900140a247bbfac71d402c23d0d6bf2713",
+      "reader_lines": 7937,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "a8a6473d2a6fa186ed4c19e90465515543752d38a87b14589fe32210211ea23a",
+      "source_lines": 10,
+      "reader_sha256": "4e775f8b426f6a123adb0ca32315592393b774a606345583817a89908c7ebd2f",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "b6b4561467e817228d6c30a78714e03451d9e88fbd04de41a919bea56751e9a5",
+      "source_lines": 90,
+      "reader_sha256": "98b85d98c6984406e85743c01b9fb214749d41f3b8f4a98ea6b303b655d27077",
+      "reader_lines": 92,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "40f6812cdb3925f9c1d218b44b70802f08a62cdf06c33fcacb7bf225a11f986c",
+      "source_lines": 306,
+      "reader_sha256": "7a81de55041f75e97c7e3c4311d1cb69f43edc366798f340fbcb54cada2afc45",
+      "reader_lines": 306,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/litsearch.md",
+      "source_sha256": "aac1bdd096ce69f407b9551c5cdff15514b81da87e64a6fc88bbe7ddaefc6937",
+      "source_lines": 204,
+      "reader_sha256": "7a8144901e208dfa3cfb28c4ed4b124504786ed08da37bd087563e796ec4ff27",
+      "reader_lines": 206,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "horizon_nonneg",
+              "type": "0 ≤ T"
+            },
+            {
+              "binder": "explicit",
+              "name": "Ω",
+              "type": "Type u"
+            },
+            {
+              "binder": "inst_implicit",
+              "name": "mΩ",
+              "type": "MeasurableSpace Ω"
+            },
+            {
+              "binder": "explicit",
+              "name": "P",
+              "type": "MeasureTheory.Measure Ω"
+            },
+            {
+              "binder": "inst_implicit",
+              "name": "prob",
+              "type": "MeasureTheory.IsProbabilityMeasure P"
+            },
+            {
+              "binder": "explicit",
+              "name": "𝓕",
+              "type": "MeasureTheory.Filtration (↑(Set.Icc 0 T)) mΩ",
+              "type_typed": "MeasureTheory.Filtration (↑(Set.Icc 0 T) : Type) mΩ"
+            },
+            {
+              "binder": "explicit",
+              "name": "usual",
+              "type": "AmericanPutPremiumCalibratedNearExpiry.UsualConditions 𝓕 P"
+            },
+            {
+              "binder": "explicit",
+              "name": "X",
+              "type": "↑(Set.Icc 0 T) → Ω → ℝ",
+              "type_typed": "(↑(Set.Icc 0 T) : Type) → Ω → ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "martingale",
+              "type": "MeasureTheory.Martingale X 𝓕 P"
+            },
+            {
+              "binder": "explicit",
+              "name": "cadlag",
+              "type": "∀ᵐ (ω : Ω) ∂P, IsCadlag fun (t : ↑(Set.Icc 0 T)) => X t ω",
+              "type_typed": "∀ᵐ (ω : Ω) ∂P, IsCadlag fun (t : (↑(Set.Icc 0 T) : Type)) => X t ω"
+            },
+            {
+              "binder": "explicit",
+              "name": "marginal",
+              "type": "∀ (t : ↑(Set.Icc 0 T)), ProbabilityTheory.HasLaw (X t) (ν ↑t) P",
+              "type_typed": "∀ (t : (↑(Set.Icc 0 T) : Type)), ProbabilityTheory.HasLaw (X t) (ν (↑t : ℝ)) P"
+            }
+          ],
+          "name": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.mk",
+          "type": "{T : ℝ} →\n  {ν : ℝ → MeasureTheory.Measure ℝ} →\n    0 ≤ T →\n      (Ω : Type u) →\n        [mΩ : MeasurableSpace Ω] →\n          (P : MeasureTheory.Measure Ω) →\n            [prob : MeasureTheory.IsProbabilityMeasure P] →\n              (𝓕 : MeasureTheory.Filtration (↑(Set.Icc 0 T)) mΩ) →\n                AmericanPutPremiumCalibratedNearExpiry.UsualConditions 𝓕 P →\n                  (X : ↑(Set.Icc 0 T) → Ω → ℝ) →\n                    MeasureTheory.Martingale X 𝓕 P →\n                      (∀ᵐ (ω : Ω) ∂P, IsCadlag fun (t : ↑(Set.Icc 0 T)) => X t ω) →\n                        (∀ (t : ↑(Set.Icc 0 T)), ProbabilityTheory.HasLaw (X t) (ν ↑t) P) →\n                          AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale T ν"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "horizon_nonneg",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.horizon_nonneg",
+          "type": "0 ≤ T"
+        },
+        {
+          "binder": "explicit",
+          "name": "Ω",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.Ω",
+          "type": "Type u"
+        },
+        {
+          "binder": "inst_implicit",
+          "name": "mΩ",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.mΩ",
+          "type": "MeasurableSpace Ω"
+        },
+        {
+          "binder": "explicit",
+          "name": "P",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.P",
+          "type": "MeasureTheory.Measure Ω"
+        },
+        {
+          "binder": "inst_implicit",
+          "name": "prob",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.prob",
+          "type": "MeasureTheory.IsProbabilityMeasure P"
+        },
+        {
+          "binder": "explicit",
+          "name": "𝓕",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.𝓕",
+          "type": "MeasureTheory.Filtration (↑(Set.Icc 0 T)) mΩ",
+          "type_typed": "MeasureTheory.Filtration (↑(Set.Icc 0 T) : Type) mΩ"
+        },
+        {
+          "binder": "explicit",
+          "name": "usual",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.usual",
+          "type": "AmericanPutPremiumCalibratedNearExpiry.UsualConditions 𝓕 P"
+        },
+        {
+          "binder": "explicit",
+          "name": "X",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.X",
+          "type": "↑(Set.Icc 0 T) → Ω → ℝ",
+          "type_typed": "(↑(Set.Icc 0 T) : Type) → Ω → ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "martingale",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.martingale",
+          "type": "MeasureTheory.Martingale X 𝓕 P"
+        },
+        {
+          "binder": "explicit",
+          "name": "cadlag",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.cadlag",
+          "type": "∀ᵐ (ω : Ω) ∂P, IsCadlag fun (t : ↑(Set.Icc 0 T)) => X t ω",
+          "type_typed": "∀ᵐ (ω : Ω) ∂P, IsCadlag fun (t : (↑(Set.Icc 0 T) : Type)) => X t ω"
+        },
+        {
+          "binder": "explicit",
+          "name": "marginal",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale.marginal",
+          "type": "∀ (t : ↑(Set.Icc 0 T)), ProbabilityTheory.HasLaw (X t) (ν ↑t) P",
+          "type_typed": "∀ (t : (↑(Set.Icc 0 T) : Type)), ProbabilityTheory.HasLaw (X t) (ν (↑t : ℝ)) P"
+        }
+      ],
+      "kind": "structure",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale",
+      "type": "ℝ → (ℝ → MeasureTheory.Measure ℝ) → Type (u + 1)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "toCalibratedMartingale",
+              "type": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale S fun (t : ℝ) => ProbabilityTheory.gaussianReal 0 t.toNNReal"
+            },
+            {
+              "binder": "explicit",
+              "name": "ρ",
+              "type": "toCalibratedMartingale.Ω → WithTop ↑(Set.Icc 0 S)",
+              "type_typed": "toCalibratedMartingale.Ω → WithTop (↑(Set.Icc 0 S) : Type)"
+            },
+            {
+              "binder": "explicit",
+              "name": "isStoppingTime",
+              "type": "MeasureTheory.IsStoppingTime toCalibratedMartingale.𝓕 ρ"
+            },
+            {
+              "binder": "explicit",
+              "name": "sign",
+              "type": "∀ᵐ (ω : toCalibratedMartingale.Ω) ∂toCalibratedMartingale.P, ∀ (t : ↑(Set.Icc 0 S)), ρ ω ≤ ↑t → toCalibratedMartingale.X t ω ≤ 0",
+              "type_typed": "∀ᵐ (ω : toCalibratedMartingale.Ω) ∂toCalibratedMartingale.P, ∀ (t : (↑(Set.Icc 0 S) : Type)), ρ ω ≤ (↑t : WithTop (↑(Set.Icc 0 S) : Type)) → toCalibratedMartingale.X t ω ≤ 0"
+            }
+          ],
+          "name": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.mk",
+          "type": "{S : ℝ} →\n  (toCalibratedMartingale :\n      AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale S fun (t : ℝ) =>\n        ProbabilityTheory.gaussianReal 0 t.toNNReal) →\n    (ρ : toCalibratedMartingale.Ω → WithTop ↑(Set.Icc 0 S)) →\n      MeasureTheory.IsStoppingTime toCalibratedMartingale.𝓕 ρ →\n        (∀ᵐ (ω : toCalibratedMartingale.Ω) ∂toCalibratedMartingale.P,\n            ∀ (t : ↑(Set.Icc 0 S)), ρ ω ≤ ↑t → toCalibratedMartingale.X t ω ≤ 0) →\n          AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy S"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "toCalibratedMartingale",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.toCalibratedMartingale",
+          "subobject": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale",
+          "type": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale S fun (t : ℝ) => ProbabilityTheory.gaussianReal 0 t.toNNReal"
+        },
+        {
+          "binder": "explicit",
+          "name": "ρ",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.ρ",
+          "type": "toCalibratedMartingale.Ω → WithTop ↑(Set.Icc 0 S)",
+          "type_typed": "toCalibratedMartingale.Ω → WithTop (↑(Set.Icc 0 S) : Type)"
+        },
+        {
+          "binder": "explicit",
+          "name": "isStoppingTime",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.isStoppingTime",
+          "type": "MeasureTheory.IsStoppingTime toCalibratedMartingale.𝓕 ρ"
+        },
+        {
+          "binder": "explicit",
+          "name": "sign",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.sign",
+          "type": "∀ᵐ (ω : toCalibratedMartingale.Ω) ∂toCalibratedMartingale.P, ∀ (t : ↑(Set.Icc 0 S)), ρ ω ≤ ↑t → toCalibratedMartingale.X t ω ≤ 0",
+          "type_typed": "∀ᵐ (ω : toCalibratedMartingale.Ω) ∂toCalibratedMartingale.P, ∀ (t : (↑(Set.Icc 0 S) : Type)), ρ ω ≤ (↑t : WithTop (↑(Set.Icc 0 S) : Type)) → toCalibratedMartingale.X t ω ≤ 0"
+        }
+      ],
+      "kind": "structure",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy",
+      "type": "ℝ → Type (u + 1)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.reward",
+      "type": "{S : ℝ} → AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy S → ℝ",
+      "value": "fun {S : ℝ} (q : AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy S) =>\n  ∫ (ω : q.Ω), AmericanPutPremiumCalibratedNearExpiry.timeLeft S (q.ρ ω) ∂q.P"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.stopCDF",
+      "type": "{S : ℝ} → AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy S → ℝ → ℝ",
+      "value": "fun {S : ℝ} (q : AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy S) (s : ℝ) =>\n  q.P.real {ω : q.Ω | ∃ (t : ↑(Set.Icc 0 S)), q.ρ ω = ↑t ∧ ↑t ≤ s}",
+      "value_typed": "fun {S : ℝ} (q : AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy S) (s : ℝ) =>\n  q.P.real {ω : q.Ω | ∃ (t : (↑(Set.Icc 0 S) : Type)), q.ρ ω = (↑t : WithTop (↑(Set.Icc 0 S) : Type)) ∧ (↑t : ℝ) ≤ s}"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "toCalibratedMartingale",
+              "type": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale T (AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw σ K)"
+            },
+            {
+              "binder": "explicit",
+              "name": "nonneg",
+              "type": "∀ᵐ (ω : toCalibratedMartingale.Ω) ∂toCalibratedMartingale.P, ∀ (t : ↑(Set.Icc 0 T)), 0 ≤ toCalibratedMartingale.X t ω",
+              "type_typed": "∀ᵐ (ω : toCalibratedMartingale.Ω) ∂toCalibratedMartingale.P, ∀ (t : (↑(Set.Icc 0 T) : Type)), 0 ≤ toCalibratedMartingale.X t ω"
+            },
+            {
+              "binder": "explicit",
+              "name": "τ",
+              "type": "toCalibratedMartingale.Ω → ↑(Set.Icc 0 T)",
+              "type_typed": "toCalibratedMartingale.Ω → (↑(Set.Icc 0 T) : Type)"
+            },
+            {
+              "binder": "explicit",
+              "name": "isStoppingTime",
+              "type": "MeasureTheory.IsStoppingTime toCalibratedMartingale.𝓕 fun (ω : toCalibratedMartingale.Ω) => ↑(τ ω)",
+              "type_typed": "MeasureTheory.IsStoppingTime toCalibratedMartingale.𝓕 fun (ω : toCalibratedMartingale.Ω) => (↑(τ ω) : WithTop (↑(Set.Icc 0 T) : Type))"
+            }
+          ],
+          "name": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.mk",
+          "type": "{σ K T : ℝ} →\n  (toCalibratedMartingale :\n      AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale T\n        (AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw σ K)) →\n    (∀ᵐ (ω : toCalibratedMartingale.Ω) ∂toCalibratedMartingale.P,\n        ∀ (t : ↑(Set.Icc 0 T)), 0 ≤ toCalibratedMartingale.X t ω) →\n      (τ : toCalibratedMartingale.Ω → ↑(Set.Icc 0 T)) →\n        (MeasureTheory.IsStoppingTime toCalibratedMartingale.𝓕 fun (ω : toCalibratedMartingale.Ω) => ↑(τ ω)) →\n          AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "toCalibratedMartingale",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.toCalibratedMartingale",
+          "subobject": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale",
+          "type": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale T (AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw σ K)"
+        },
+        {
+          "binder": "explicit",
+          "name": "nonneg",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.nonneg",
+          "type": "∀ᵐ (ω : toCalibratedMartingale.Ω) ∂toCalibratedMartingale.P, ∀ (t : ↑(Set.Icc 0 T)), 0 ≤ toCalibratedMartingale.X t ω",
+          "type_typed": "∀ᵐ (ω : toCalibratedMartingale.Ω) ∂toCalibratedMartingale.P, ∀ (t : (↑(Set.Icc 0 T) : Type)), 0 ≤ toCalibratedMartingale.X t ω"
+        },
+        {
+          "binder": "explicit",
+          "name": "τ",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.τ",
+          "type": "toCalibratedMartingale.Ω → ↑(Set.Icc 0 T)",
+          "type_typed": "toCalibratedMartingale.Ω → (↑(Set.Icc 0 T) : Type)"
+        },
+        {
+          "binder": "explicit",
+          "name": "isStoppingTime",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.isStoppingTime",
+          "type": "MeasureTheory.IsStoppingTime toCalibratedMartingale.𝓕 fun (ω : toCalibratedMartingale.Ω) => ↑(τ ω)",
+          "type_typed": "MeasureTheory.IsStoppingTime toCalibratedMartingale.𝓕 fun (ω : toCalibratedMartingale.Ω) => (↑(τ ω) : WithTop (↑(Set.Icc 0 T) : Type))"
+        }
+      ],
+      "kind": "structure",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel",
+      "type": "ℝ → ℝ → ℝ → Type (u + 1)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.earlyExercise",
+      "type": "{σ K T : ℝ} → (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) → ℝ → Set q.Ω",
+      "value": "fun {σ K T : ℝ} (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) (r : ℝ) =>\n  {ω : q.Ω | ↑(q.τ ω) < T ∧ q.X (q.τ ω) ω < K * Real.exp (-r * ↑(q.τ ω))}",
+      "value_typed": "fun {σ K T : ℝ} (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) (r : ℝ) =>\n  {ω : q.Ω | (↑(q.τ ω) : ℝ) < T ∧ q.X (q.τ ω) ω < K * Real.exp (-r * (↑(q.τ ω) : ℝ))}"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.exerciseCDF",
+      "type": "{σ K T : ℝ} → AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T → ℝ → ℝ → ℝ",
+      "value": "fun {σ K T : ℝ} (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) (r s : ℝ) =>\n  q.P.real {ω : q.Ω | ↑(q.τ ω) ≤ T * s ∧ ω ∈ q.earlyExercise r}",
+      "value_typed": "fun {σ K T : ℝ} (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) (r s : ℝ) =>\n  q.P.real {ω : q.Ω | (↑(q.τ ω) : ℝ) ≤ T * s ∧ ω ∈ q.earlyExercise r}"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.gain.eq_1",
+          "statement": "∀ {σ K T : ℝ} (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) (r : ℝ), q.gain r = ∫ (ω : q.Ω), max (K * Real.exp (-r * (↑(q.τ ω) : ℝ)) - q.X (q.τ ω) ω) 0 ∂q.P - ∫ (ω : q.Ω), max (K * Real.exp (-r * T) - q.X ⟨T, ⋯⟩ ω) 0 ∂q.P"
+        }
+      ],
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.gain",
+      "type": "{σ K T : ℝ} → AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T → ℝ → ℝ",
+      "value": "fun {σ K T : ℝ} (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) (r : ℝ) =>\n  ∫ (ω : q.Ω), max (K * Real.exp (-r * ↑(q.τ ω)) - q.X (q.τ ω) ω) 0 ∂q.P -\n    ∫ (ω : q.Ω), max (K * Real.exp (-r * T) - q.X ⟨T, ⋯⟩ ω) 0 ∂q.P",
+      "value_typed": "fun {σ K T : ℝ} (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) (r : ℝ) =>\n  ∫ (ω : q.Ω), max (K * Real.exp (-r * (↑(q.τ ω) : ℝ)) - q.X (q.τ ω) ω) 0 ∂q.P -\n    ∫ (ω : q.Ω), max (K * Real.exp (-r * T) - q.X ⟨T, ⋯⟩ ω) 0 ∂q.P"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "rightContinuous",
+              "type": "𝓕.rightCont ≤ 𝓕"
+            },
+            {
+              "binder": "explicit",
+              "name": "complete",
+              "type": "∀ (i : ι) (s : Set Ω), P s = 0 → MeasurableSet s",
+              "type_typed": "∀ (i : ι) (s : Set Ω), (P : Set Ω → ENNReal) s = 0 → MeasurableSet s"
+            }
+          ],
+          "name": "AmericanPutPremiumCalibratedNearExpiry.UsualConditions.mk",
+          "type": "∀ {ι : Type v} [inst : PartialOrder ι] {Ω : Type u} {mΩ : MeasurableSpace Ω} {𝓕 : MeasureTheory.Filtration ι mΩ}\n  {P : MeasureTheory.Measure Ω},\n  𝓕.rightCont ≤ 𝓕 →\n    (∀ (i : ι) (s : Set Ω), P s = 0 → MeasurableSet s) → AmericanPutPremiumCalibratedNearExpiry.UsualConditions 𝓕 P"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "rightContinuous",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.UsualConditions.rightContinuous",
+          "type": "𝓕.rightCont ≤ 𝓕"
+        },
+        {
+          "binder": "explicit",
+          "name": "complete",
+          "projection": "AmericanPutPremiumCalibratedNearExpiry.UsualConditions.complete",
+          "type": "∀ (i : ι) (s : Set Ω), P s = 0 → MeasurableSet s",
+          "type_typed": "∀ (i : ι) (s : Set Ω), (P : Set Ω → ENNReal) s = 0 → MeasurableSet s"
+        }
+      ],
+      "kind": "structure",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.UsualConditions",
+      "type": "{ι : Type v} →\n  [inst : PartialOrder ι] →\n    {Ω : Type u} → {mΩ : MeasurableSpace Ω} → MeasureTheory.Filtration ι mΩ → MeasureTheory.Measure Ω → Prop"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw.eq_1",
+          "statement": "∀ (σ K t : ℝ), AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw σ K t = MeasureTheory.Measure.map (fun (z : ℝ) => K * Real.exp (σ * √t * z - σ ^ 2 * t / 2)) (ProbabilityTheory.gaussianReal 0 1)"
+        }
+      ],
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw",
+      "type": "ℝ → ℝ → ℝ → MeasureTheory.Measure ℝ",
+      "value": "fun (σ K t : ℝ) =>\n  MeasureTheory.Measure.map (fun (z : ℝ) => K * Real.exp (σ * √t * z - σ ^ 2 * t / 2))\n    (ProbabilityTheory.gaussianReal 0 1)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.exerciseLaw",
+      "type": "ℝ → ℝ",
+      "value": "fun (s : ℝ) =>\n  have t := AmericanPutPremiumCalibratedNearExpiry.lateHorizon * s;\n  if t ≤ 0 then 0\n  else\n    if t ≤ 1 then\n      Real.exp (-2 * AmericanPutPremiumCalibratedNearExpiry.switchC * AmericanPutPremiumCalibratedNearExpiry.switchD) *\n        AmericanPutPremiumCalibratedNearExpiry.stdCdf\n          (AmericanPutPremiumCalibratedNearExpiry.switchD * √t - AmericanPutPremiumCalibratedNearExpiry.switchC / √t)\n    else AmericanPutPremiumCalibratedNearExpiry.stdCdf (-AmericanPutPremiumCalibratedNearExpiry.lateBoundary t)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.exerciseValue",
+      "type": "ℝ",
+      "value": "1 / 2 -\n  1 / AmericanPutPremiumCalibratedNearExpiry.lateHorizon *\n    ((AmericanPutPremiumCalibratedNearExpiry.stdPdf AmericanPutPremiumCalibratedNearExpiry.switchA -\n          AmericanPutPremiumCalibratedNearExpiry.stdPdf AmericanPutPremiumCalibratedNearExpiry.switchB) /\n        (2 * AmericanPutPremiumCalibratedNearExpiry.switchD) +\n      ∫ (u : ℝ) in 0..AmericanPutPremiumCalibratedNearExpiry.switchA,\n        AmericanPutPremiumCalibratedNearExpiry.lateTime u * AmericanPutPremiumCalibratedNearExpiry.stdPdf u)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.gaussianSignSup",
+      "type": "ℝ",
+      "value": "sSup (Set.range fun (q : AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy 1) => q.reward)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.lateBoundary",
+      "type": "ℝ → ℝ",
+      "value": "fun (t : ℝ) =>\n  sSup\n    {u : ℝ |\n      u ∈ Set.Icc 0 AmericanPutPremiumCalibratedNearExpiry.switchA ∧\n        t ≤ AmericanPutPremiumCalibratedNearExpiry.lateTime u}"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.lateHorizon",
+      "type": "ℝ",
+      "value": "AmericanPutPremiumCalibratedNearExpiry.lateTime 0"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.lateRate",
+      "type": "ℝ → ℝ",
+      "value": "fun (u : ℝ) =>\n  2 *\n    (AmericanPutPremiumCalibratedNearExpiry.tangencyRoot u + 1 / AmericanPutPremiumCalibratedNearExpiry.tangencyRoot u -\n      u)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.lateTime",
+      "type": "ℝ → ℝ",
+      "value": "fun (u : ℝ) =>\n  Real.exp\n    (∫ (z : ℝ) in u..AmericanPutPremiumCalibratedNearExpiry.switchA, AmericanPutPremiumCalibratedNearExpiry.lateRate z)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.premiumSup",
+      "type": "ℝ → ℝ → ℝ → ℝ → ℝ",
+      "value": "fun (σ r K T : ℝ) => sSup (Set.range fun (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) => q.gain r)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.stdCdf",
+      "type": "ℝ → ℝ",
+      "value": "fun (x : ℝ) => ↑(ProbabilityTheory.cdf (ProbabilityTheory.gaussianReal 0 1)) x",
+      "value_typed": "fun (x : ℝ) => (↑(ProbabilityTheory.cdf (ProbabilityTheory.gaussianReal 0 1)) : ℝ → ℝ) x"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.stdPdf",
+      "type": "ℝ → ℝ",
+      "value": "fun (x : ℝ) => ProbabilityTheory.gaussianPDFReal 0 1 x"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.switchA",
+      "type": "ℝ",
+      "value": "AmericanPutPremiumCalibratedNearExpiry.switchPoint.1"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.switchB",
+      "type": "ℝ",
+      "value": "AmericanPutPremiumCalibratedNearExpiry.switchPoint.2.1"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.switchC",
+      "type": "ℝ",
+      "value": "AmericanPutPremiumCalibratedNearExpiry.switchPoint.2.2"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.switchCentre",
+      "type": "ℝ × ℝ × ℝ",
+      "value": "(0.333018772666695, 1.372764011339297, 0.345949399965066)"
+    },
+    {
+      "equations": [
+        {
+          "name": "AmericanPutPremiumCalibratedNearExpiry.switchCube.eq_1",
+          "statement": "AmericanPutPremiumCalibratedNearExpiry.switchCube = {p : ℝ × ℝ × ℝ | |p.1 - AmericanPutPremiumCalibratedNearExpiry.switchCentre.1| ≤ 1 / 10 ^ 11 ∧ |p.2.1 - AmericanPutPremiumCalibratedNearExpiry.switchCentre.2.1| ≤ 1 / 10 ^ 11 ∧ |p.2.2 - AmericanPutPremiumCalibratedNearExpiry.switchCentre.2.2| ≤ 1 / 10 ^ 11}"
+        }
+      ],
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.switchCube",
+      "type": "Set (ℝ × ℝ × ℝ)",
+      "value": "{p : ℝ × ℝ × ℝ |\n  |p.1 - AmericanPutPremiumCalibratedNearExpiry.switchCentre.1| ≤ 1 / 10 ^ 11 ∧\n    |p.2.1 - AmericanPutPremiumCalibratedNearExpiry.switchCentre.2.1| ≤ 1 / 10 ^ 11 ∧\n      |p.2.2 - AmericanPutPremiumCalibratedNearExpiry.switchCentre.2.2| ≤ 1 / 10 ^ 11}"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.switchD",
+      "type": "ℝ",
+      "value": "AmericanPutPremiumCalibratedNearExpiry.switchB - AmericanPutPremiumCalibratedNearExpiry.switchC"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.switchMass",
+      "type": "ℝ → ℝ → ℝ",
+      "value": "fun (b c : ℝ) => Real.exp (-2 * c * (b - c)) * AmericanPutPremiumCalibratedNearExpiry.stdCdf (b - c - c)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.switchPoint",
+      "type": "ℝ × ℝ × ℝ",
+      "value": "if h :\n    ∃ p ∈ AmericanPutPremiumCalibratedNearExpiry.switchCube,\n      AmericanPutPremiumCalibratedNearExpiry.switchResidual p = 0 then\n  h.choose\nelse AmericanPutPremiumCalibratedNearExpiry.switchCentre"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.switchResidual",
+      "type": "ℝ × ℝ × ℝ → ℝ × ℝ × ℝ",
+      "value": "fun (p : ℝ × ℝ × ℝ) =>\n  have a := p.1;\n  have b := p.2.1;\n  have c := p.2.2;\n  (AmericanPutPremiumCalibratedNearExpiry.stdCdf (-a) - AmericanPutPremiumCalibratedNearExpiry.switchMass b c,\n    AmericanPutPremiumCalibratedNearExpiry.stdPdf a - AmericanPutPremiumCalibratedNearExpiry.stdPdf b -\n      ((AmericanPutPremiumCalibratedNearExpiry.switchMass b c - AmericanPutPremiumCalibratedNearExpiry.stdCdf (-b)) /\n          (b - c) +\n        2 *\n          (c * AmericanPutPremiumCalibratedNearExpiry.switchMass b c -\n            AmericanPutPremiumCalibratedNearExpiry.stdPdf b)),\n    Real.exp ((b ^ 2 - a ^ 2) / 2) - (1 + b * (b - a)))"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.tangencyRoot",
+      "type": "ℝ → ℝ",
+      "value": "fun (u : ℝ) => sInf {v : ℝ | 1 < v ∧ Real.exp ((v ^ 2 - u ^ 2) / 2) = 1 + v * (v - u)}"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutPremiumCalibratedNearExpiry.timeLeft",
+      "type": "(S : ℝ) → WithTop ↑(Set.Icc 0 S) → ℝ",
+      "type_typed": "(S : ℝ) → WithTop (↑(Set.Icc 0 S) : Type) → ℝ",
+      "value": "fun (S : ℝ) (ρ : WithTop ↑(Set.Icc 0 S)) => WithTop.recTopCoe 0 (fun (t : ↑(Set.Icc 0 S)) => max (S - ↑t) 0) ρ",
+      "value_typed": "fun (S : ℝ) (ρ : WithTop (↑(Set.Icc 0 S) : Type)) =>\n  WithTop.recTopCoe 0 (fun (t : (↑(Set.Icc 0 S) : Type)) => max (S - (↑t : ℝ)) 0) ρ"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.mk",
+      "details": [
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.mk.inj",
+      "details": [
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.mk.injEq",
+      "details": [
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.rec",
+      "details": [
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.reward",
+      "details": [
+        "MeasureTheory.integral",
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.stopCDF",
+      "details": [
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.gain",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+      "details": [
+        "Real.sqrt",
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseLaw",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseLaw",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseValue",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseValue",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussianSignSup",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussian_optimal_value",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+      "details": [
+        "Real.sqrt",
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.lateBoundary",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.lateRate",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.lateTime",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.premiumSup",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.switchCube",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.switchPoint",
+      "details": [
+        "Exists.choose"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.switchResidual",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.tangencyRoot",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.tangencyRoot",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+      "statement": "∀ (σ r K : ℝ),\n  0 < σ →\n    0 < r →\n      0 < K →\n        have F := AmericanPutPremiumCalibratedNearExpiry.exerciseLaw;\n        have C := AmericanPutPremiumCalibratedNearExpiry.gaussianSignSup;\n        C = ∫ (s : ℝ) in 0..1, F s ∧ 0.40030837 < C ∧ C < 0.40030838 ∧ F 1 = 1 / 2 ∧ (∃ (q : AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy 1), q.reward = C ∧ ∀ s ∈ Set.Icc 0 1, q.stopCDF s = F s) ∧ (∀ (T : ℝ), 0 < T → Nonempty (AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) ∧ BddAbove (Set.range fun (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T) => q.gain r)) ∧ (∃ (A : ℝ) (T₀ : ℝ), 0 < A ∧ 0 < T₀ ∧ ∀ T ∈ Set.Ioo 0 T₀, |AmericanPutPremiumCalibratedNearExpiry.premiumSup σ r K T / (r * K * T) - C| ≤ A * √T ∧ ∀ (q : AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K T), ∀ s ∈ Set.Icc 0 1, |q.exerciseCDF r s - F s| ≤ A * √((AmericanPutPremiumCalibratedNearExpiry.premiumSup σ r K T - q.gain r) / (r * K * T) + √T)) ∧ Filter.Tendsto (fun (T : ℝ) => AmericanPutPremiumCalibratedNearExpiry.premiumSup σ r K T / (r * K * T)) (nhdsWithin 0 (Set.Ioi 0)) (nhds C) ∧ Filter.Tendsto (fun (T : ℝ) => AmericanPutPremiumCalibratedNearExpiry.premiumSup σ r K T / (K * (1 - Real.exp (-r * T)))) (nhdsWithin 0 (Set.Ioi 0)) (nhds C) ∧ ∀ (T : ℕ → ℝ) (q : (n : ℕ) → AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel σ K (T n)), (∀ (n : ℕ), 0 < T n) → Filter.Tendsto T Filter.atTop (nhds 0) → Filter.Tendsto (fun (n : ℕ) => (AmericanPutPremiumCalibratedNearExpiry.premiumSup σ r K (T n) - (q n).gain r) / T n) Filter.atTop (nhds 0) → TendstoUniformlyOn (fun (n : ℕ) (s : ℝ) => (q n).exerciseCDF r s) F Filter.atTop (Set.Icc 0 1) ∧ Filter.Tendsto (fun (n : ℕ) => (q n).P.real ((q n).earlyExercise r)ᶜ) Filter.atTop (nhds (1 / 2))",
+      "statement_sha256": "49b02ca90c8b89adc2fe1725744fa7ab0281a6ba5a2cda0dec8199535290b8a9"
+    },
+    {
+      "name": "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined",
+      "statement": "(∀ u ∈ Set.Icc 0 AmericanPutPremiumCalibratedNearExpiry.switchA, (∃! v : ℝ, 1 < v ∧ Real.exp ((v ^ 2 - u ^ 2) / 2) = 1 + v * (v - u)) ∧ 1 < AmericanPutPremiumCalibratedNearExpiry.tangencyRoot u ∧ Real.exp ((AmericanPutPremiumCalibratedNearExpiry.tangencyRoot u ^ 2 - u ^ 2) / 2) = 1 + AmericanPutPremiumCalibratedNearExpiry.tangencyRoot u * (AmericanPutPremiumCalibratedNearExpiry.tangencyRoot u - u)) ∧ ContinuousOn AmericanPutPremiumCalibratedNearExpiry.lateRate (Set.Icc 0 AmericanPutPremiumCalibratedNearExpiry.switchA) ∧ 1 < AmericanPutPremiumCalibratedNearExpiry.lateHorizon ∧ StrictAntiOn AmericanPutPremiumCalibratedNearExpiry.lateTime (Set.Icc 0 AmericanPutPremiumCalibratedNearExpiry.switchA) ∧ Set.BijOn AmericanPutPremiumCalibratedNearExpiry.lateTime (Set.Icc 0 AmericanPutPremiumCalibratedNearExpiry.switchA) (Set.Icc 1 AmericanPutPremiumCalibratedNearExpiry.lateHorizon) ∧ (∀ t ∈ Set.Icc 1 AmericanPutPremiumCalibratedNearExpiry.lateHorizon, AmericanPutPremiumCalibratedNearExpiry.lateBoundary t ∈ Set.Icc 0 AmericanPutPremiumCalibratedNearExpiry.switchA ∧ AmericanPutPremiumCalibratedNearExpiry.lateTime (AmericanPutPremiumCalibratedNearExpiry.lateBoundary t) = t) ∧ AmericanPutPremiumCalibratedNearExpiry.exerciseLaw 0 = 0 ∧ (∀ t ∈ Set.Ioc 0 1, AmericanPutPremiumCalibratedNearExpiry.exerciseLaw (t / AmericanPutPremiumCalibratedNearExpiry.lateHorizon) = Real.exp (-2 * AmericanPutPremiumCalibratedNearExpiry.switchC * AmericanPutPremiumCalibratedNearExpiry.switchD) * AmericanPutPremiumCalibratedNearExpiry.stdCdf (AmericanPutPremiumCalibratedNearExpiry.switchD * √t - AmericanPutPremiumCalibratedNearExpiry.switchC / √t)) ∧ (∀ t ∈ Set.Icc 1 AmericanPutPremiumCalibratedNearExpiry.lateHorizon, AmericanPutPremiumCalibratedNearExpiry.exerciseLaw (t / AmericanPutPremiumCalibratedNearExpiry.lateHorizon) = AmericanPutPremiumCalibratedNearExpiry.stdCdf (-AmericanPutPremiumCalibratedNearExpiry.lateBoundary t)) ∧ ContinuousOn AmericanPutPremiumCalibratedNearExpiry.exerciseLaw (Set.Icc 0 1) ∧ MonotoneOn AmericanPutPremiumCalibratedNearExpiry.exerciseLaw (Set.Icc 0 1) ∧ AmericanPutPremiumCalibratedNearExpiry.exerciseLaw 1 = 1 / 2",
+      "statement_sha256": "c8395e6bd8f5bf5185e3e5ebafba8ff5478bfcb6d805cc9d2de52adc9e1d21e3"
+    },
+    {
+      "name": "AmericanPutPremiumCalibratedNearExpiry.gaussian_optimal_value",
+      "statement": "IsGreatest (Set.range fun (q : AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy 1) => q.reward) AmericanPutPremiumCalibratedNearExpiry.exerciseValue ∧ AmericanPutPremiumCalibratedNearExpiry.gaussianSignSup = AmericanPutPremiumCalibratedNearExpiry.exerciseValue ∧ AmericanPutPremiumCalibratedNearExpiry.exerciseValue = ∫ (s : ℝ) in 0..1, AmericanPutPremiumCalibratedNearExpiry.exerciseLaw s ∧ 0.40030837 < AmericanPutPremiumCalibratedNearExpiry.exerciseValue ∧ AmericanPutPremiumCalibratedNearExpiry.exerciseValue < 0.40030838 ∧ ∃ (q : AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy 1), q.reward = AmericanPutPremiumCalibratedNearExpiry.exerciseValue ∧ ∀ s ∈ Set.Icc 0 1, q.stopCDF s = AmericanPutPremiumCalibratedNearExpiry.exerciseLaw s",
+      "statement_sha256": "b2e5e353560b560de54fc2b1b9ed85bc2162746fc92e6eac612e90a68a85582a"
+    },
+    {
+      "name": "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+      "statement": "(∃ (A : ℝ), 0 < A ∧ ∀ (q : AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy 1), ∀ s ∈ Set.Icc 0 1, |q.stopCDF s - AmericanPutPremiumCalibratedNearExpiry.exerciseLaw s| ≤ A * √(AmericanPutPremiumCalibratedNearExpiry.exerciseValue - q.reward)) ∧ (∀ (β : ℝ), 1 / 2 < β → ¬∃ (A : ℝ), ∀ (q : AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy 1), ∀ s ∈ Set.Icc 0 1, |q.stopCDF s - AmericanPutPremiumCalibratedNearExpiry.exerciseLaw s| ≤ A * (AmericanPutPremiumCalibratedNearExpiry.exerciseValue - q.reward) ^ β) ∧ ∀ (q : AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy 1), q.reward = AmericanPutPremiumCalibratedNearExpiry.exerciseValue → (∀ s ∈ Set.Icc 0 1, q.stopCDF s = AmericanPutPremiumCalibratedNearExpiry.exerciseLaw s) ∧ q.P.real {ω : q.Ω | q.ρ ω = ⊤} = 1 / 2",
+      "statement_sha256": "ce65a80ead01b91ccddfcf02f3aa129a7db5693e998e787d7ba562ff565711a4"
+    },
+    {
+      "name": "AmericanPutPremiumCalibratedNearExpiry.switch_equations_unique_root",
+      "statement": "(∃! p : ℝ × ℝ × ℝ, p ∈ AmericanPutPremiumCalibratedNearExpiry.switchCube ∧ AmericanPutPremiumCalibratedNearExpiry.switchResidual p = 0) ∧ AmericanPutPremiumCalibratedNearExpiry.switchPoint ∈ AmericanPutPremiumCalibratedNearExpiry.switchCube ∧ AmericanPutPremiumCalibratedNearExpiry.switchResidual AmericanPutPremiumCalibratedNearExpiry.switchPoint = 0",
+      "statement_sha256": "5dcbf86b8b13ce238f14f02b80cf78e4acf0b19a075b223f536198efbffda4e6"
+    }
+  ]
+}

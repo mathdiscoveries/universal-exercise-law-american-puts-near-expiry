@@ -1,0 +1,257 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "1a1ec3e51ef9f666c4f68dc766e45ef314eed9e6d932b88d3c7f62b8189d6dc7",
+    "lake-manifest.json": "20a0ac04870b1c8327a3b097825c0368a329e2f2a77ed58cfc4f377dbcd77a16",
+    "lakefile.toml": "f4993175757ff430850ed0aabc0a416ba8d07f6a2ea58b0c96b4b36d0014143a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "ab9b0454289f927155685ecede958523598c6c9be2f004dd2ce533d45d0e9428",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.mk",
+        "details": [
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.mk.inj",
+        "details": [
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.mk.injEq",
+        "details": [
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.rec",
+        "details": [
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.reward",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.stopCDF",
+        "details": [
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.gain",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+        "details": [
+          "Real.sqrt",
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseLaw",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseLaw",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseValue",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseValue",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussianSignSup",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussian_optimal_value",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+        "details": [
+          "Real.sqrt",
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.lateBoundary",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.lateRate",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.lateTime",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.premiumSup",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.switchCube",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.switchPoint",
+        "details": [
+          "Exists.choose"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.switchResidual",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.tangencyRoot",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutPremiumCalibratedNearExpiry.tangencyRoot",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law": "∃ (σ : ℝ) (r : ℝ) (K : ℝ) (_ : 0 < σ) (_ : 0 < r) (_ : 0 < K), True",
+      "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined": "True",
+      "AmericanPutPremiumCalibratedNearExpiry.gaussian_optimal_value": "True",
+      "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability": "True",
+      "AmericanPutPremiumCalibratedNearExpiry.switch_equations_unique_root": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law": "49b02ca90c8b89adc2fe1725744fa7ab0281a6ba5a2cda0dec8199535290b8a9",
+      "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined": "c8395e6bd8f5bf5185e3e5ebafba8ff5478bfcb6d805cc9d2de52adc9e1d21e3",
+      "AmericanPutPremiumCalibratedNearExpiry.gaussian_optimal_value": "b2e5e353560b560de54fc2b1b9ed85bc2162746fc92e6eac612e90a68a85582a",
+      "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability": "ce65a80ead01b91ccddfcf02f3aa129a7db5693e998e787d7ba562ff565711a4",
+      "AmericanPutPremiumCalibratedNearExpiry.switch_equations_unique_root": "5dcbf86b8b13ce238f14f02b80cf78e4acf0b19a075b223f536198efbffda4e6"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "AmericanPutPremiumCalibratedNearExpiry"
+}

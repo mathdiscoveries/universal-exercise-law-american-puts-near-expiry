@@ -1,0 +1,645 @@
+{
+  "schema_version": 2,
+  "discipline": "econ-finance",
+  "sources_sha256": "a0bd4a92ba5b067bc97e129d3d80508f434ee36ca23b6372aa20a205d5b9173d",
+  "scope": {
+    "axiom_reports": 1123,
+    "specification_definitions": 48,
+    "compared_theorems": 5,
+    "supporting": 1118,
+    "note": "Verify.lean queries 1,123 distinct theorems, including 5 compared results and 1,118 supporting reports (1,047 other proofs and 71 sanity checks). The comparator separately checks 48 definition entries. The model inventory contains 31 definitions. Helpers and generated declarations without their own query have no separate axiom report."
+  },
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "The following equations have a unique solution `(a,b,c)` in the closed cube of radius `10^{-11}` in the maximum norm centred at `(0.333018772666695, 1.372764011339297, 0.345949399965066)`.",
+      "lean_theorem": "AmericanPutPremiumCalibratedNearExpiry.switch_equations_unique_root",
+      "lean_statement_sha256": "5dcbf86b8b13ce238f14f02b80cf78e4acf0b19a075b223f536198efbffda4e6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "All three residuals vanish at the selected point. Existence and uniqueness use exactly the closed coordinate cube."
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "is_main": true,
+      "informal_statement": "For `0 ≤ u ≤ a`, let `v = η(u)` be the unique root `v > 1` of `e^{(v²-u²)/2} = 1 + v(v-u)`. [...] Write `u(t)` for the inverse on `[1,S]`. The distribution function `F` on `[0,1]`, with remaining mass `1/2` at infinity, is specified by [the three displayed cases].",
+      "lean_theorem": "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined",
+      "lean_statement_sha256": "c8395e6bd8f5bf5185e3e5ebafba8ff5478bfcb6d805cc9d2de52adc9e1d21e3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The selected root satisfies the equation and exceeds one. The decreasing bijection has the stated inverse. Both formulas hold at the switch. The endpoint and the optimiser in C3 give the remaining mass at infinity, made explicit in C6."
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "is_main": true,
+      "informal_statement": "`c_* := sup J = max J = C = ∫_0^1 F(s) ds`, `0.40030837 < C < 0.40030838`.",
+      "lean_theorem": "AmericanPutPremiumCalibratedNearExpiry.gaussian_optimal_value",
+      "lean_statement_sha256": "b2e5e353560b560de54fc2b1b9ed85bc2162746fc92e6eac612e90a68a85582a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "IsGreatest includes attainment. The same value is the supremum, integral and explicit constant between both strict bounds. One maximiser has the stated CDF throughout."
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "is_main": true,
+      "informal_statement": "There is a universal finite `A > 0` such that every such pair satisfies `sup_{0≤s≤1} |Pr(ρ ≤ s) - F(s)| ≤ A √(C - J)`. [Theorem context: For the same pairs with reward J, the distribution function of the stop is within A √(C - J) of F on [0, 1], with one constant A. No power of C - J above 1/2 admits a uniform constant. Every maximiser stops with distribution function F on [0, 1] and never stops with probability 1/2.]",
+      "lean_theorem": "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+      "lean_statement_sha256": "ce65a80ead01b91ccddfcf02f3aa129a7db5693e998e787d7ba562ff565711a4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "One positive real constant precedes both the strategy and the CDF argument. This is the uniform supremum bound. Maximality in C3 makes the gap nonnegative."
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "is_main": true,
+      "informal_statement": "No larger power of `C - J` works with any finite uniform constant. [Theorem context: For the same pairs with reward J, the distribution function of the stop is within A √(C - J) of F on [0, 1], with one constant A. No power of C - J above 1/2 admits a uniform constant. Every maximiser stops with distribution function F on [0, 1] and never stops with probability 1/2.]",
+      "lean_theorem": "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+      "lean_statement_sha256": "ce65a80ead01b91ccddfcf02f3aa129a7db5693e998e787d7ba562ff565711a4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The second conjunct excludes any real uniform constant at each real exponent strictly above one half."
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "is_main": true,
+      "informal_statement": "In particular the law of the stop is unique among optimisers. [Theorem context: For the same pairs with reward J, the distribution function of the stop is within A √(C - J) of F on [0, 1], with one constant A. No power of C - J above 1/2 admits a uniform constant. Every maximiser stops with distribution function F on [0, 1] and never stops with probability 1/2.]",
+      "lean_theorem": "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+      "lean_statement_sha256": "ce65a80ead01b91ccddfcf02f3aa129a7db5693e998e787d7ba562ff565711a4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Equality of reward fixes every finite CDF value and the atom at infinity. These determine the entire stopping law."
+    },
+    {
+      "id": "C7",
+      "claim_id": "C7",
+      "is_main": true,
+      "informal_statement": "For constants `A_1, T_0 > 0` depending only on the fixed parameters, every `0 < T < T_0` [...] satisfy `|e_high(T)/(rKT) - C| ≤ A_1 √T`. [Theorem context: For σ, r, K > 0 and small T, the largest calibrated premium divided by r K T is within A √T of C. For the same small positive T and every calibrated model and stopping time τ, the function s ↦ P(τ ≤ T s, τ < T, X_τ < K e^{-rτ}), with X the discounted stock price, is within A √((largest premium - gain) / (r K T) + √T) of F on [0, 1]. As T tends to 0 the largest premium divided by the interest K (1 - e^{-rT}) tends to C. For maturities T_n > 0 tending to 0 and gains within o(T_n) of the largest premium, these functions tend to F uniformly on [0, 1], and the probability of no counted exercise tends to 1/2.]",
+      "lean_theorem": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+      "lean_statement_sha256": "49b02ca90c8b89adc2fe1725744fa7ab0281a6ba5a2cda0dec8199535290b8a9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Positive parameters precede the common constants. Nonemptiness and bounded gains justify the supremum for each positive maturity. C3 identifies the centre of the two-sided bound.",
+      "nonvacuous_witness": "AmericanPutPremiumCalibratedNearExpiry.Sanity.calibrated_upper_exercise_law_nonvacuous"
+    },
+    {
+      "id": "C8",
+      "claim_id": "C8",
+      "is_main": true,
+      "informal_statement": "[...] every such model and stop satisfy `sup_{0≤s≤1} |F_T(s) - F(s)| ≤ A_1 √((e_high(T) - G_T)/(rKT) + √T)`. [Theorem context: For σ, r, K > 0 and small T, the largest calibrated premium divided by r K T is within A √T of C. For the same small positive T and every calibrated model and stopping time τ, the function s ↦ P(τ ≤ T s, τ < T, X_τ < K e^{-rτ}), with X the discounted stock price, is within A √((largest premium - gain) / (r K T) + √T) of F on [0, 1]. As T tends to 0 the largest premium divided by the interest K (1 - e^{-rT}) tends to C. For maturities T_n > 0 tending to 0 and gains within o(T_n) of the largest premium, these functions tend to F uniformly on [0, 1], and the probability of no counted exercise tends to 1/2.]",
+      "lean_theorem": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+      "lean_statement_sha256": "49b02ca90c8b89adc2fe1725744fa7ab0281a6ba5a2cda0dec8199535290b8a9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The same cutoff and constant apply to all strategies and all s including 1. Both strict exercise tests are retained and the inner square root lies inside the outer root.",
+      "nonvacuous_witness": "AmericanPutPremiumCalibratedNearExpiry.Sanity.calibrated_upper_exercise_law_nonvacuous"
+    },
+    {
+      "id": "C9",
+      "claim_id": "C9",
+      "is_main": true,
+      "informal_statement": "In particular the same `F` governs all sequences attaining the upper premium to within `o(T)`. [Theorem context: For σ, r, K > 0 and small T, the largest calibrated premium divided by r K T is within A √T of C. For the same small positive T and every calibrated model and stopping time τ, the function s ↦ P(τ ≤ T s, τ < T, X_τ < K e^{-rτ}), with X the discounted stock price, is within A √((largest premium - gain) / (r K T) + √T) of F on [0, 1]. As T tends to 0 the largest premium divided by the interest K (1 - e^{-rT}) tends to C. For maturities T_n > 0 tending to 0 and gains within o(T_n) of the largest premium, these functions tend to F uniformly on [0, 1], and the probability of no counted exercise tends to 1/2.]",
+      "lean_theorem": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+      "lean_statement_sha256": "49b02ca90c8b89adc2fe1725744fa7ab0281a6ba5a2cda0dec8199535290b8a9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The gap divided by positive maturity tends to zero. The result gives uniform CDF convergence and convergence of the uncounted probability to one half even for varying models.",
+      "nonvacuous_witness": "AmericanPutPremiumCalibratedNearExpiry.Sanity.calibrated_upper_exercise_law_nonvacuous"
+    },
+    {
+      "id": "C10",
+      "claim_id": "C10",
+      "is_main": true,
+      "informal_statement": "Its cumulative probabilities average to about 0.40030837, the fraction of interest on the strike that the largest premium captures. [Theorem context: For σ, r, K > 0 and small T, the largest calibrated premium divided by r K T is within A √T of C. For the same small positive T and every calibrated model and stopping time τ, the function s ↦ P(τ ≤ T s, τ < T, X_τ < K e^{-rτ}), with X the discounted stock price, is within A √((largest premium - gain) / (r K T) + √T) of F on [0, 1]. As T tends to 0 the largest premium divided by the interest K (1 - e^{-rT}) tends to C. For maturities T_n > 0 tending to 0 and gains within o(T_n) of the largest premium, these functions tend to F uniformly on [0, 1], and the probability of no counted exercise tends to 1/2.]",
+      "lean_theorem": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+      "lean_statement_sha256": "49b02ca90c8b89adc2fe1725744fa7ab0281a6ba5a2cda0dec8199535290b8a9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The integral lies strictly between the two quoted decimal bounds. Both premium ratios tend to this integral from positive maturities, including the ratio with exact discounted interest.",
+      "nonvacuous_witness": "AmericanPutPremiumCalibratedNearExpiry.Sanity.calibrated_upper_exercise_law_nonvacuous"
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.switchPoint",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, solution in the cube.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The unique-root theorem ensures that selection returns the actual root."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.switchCentre",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, cube centre.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "All three coordinates are the specified exact terminating decimals."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.switchResidual",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, three switch equations.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "All three components are left minus right, including the factor two on cB−φ(b)."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.stdPdf",
+      "discipline": "econ-finance",
+      "canonical_reference": "M. Abramowitz and I. A. Stegun (eds.), Handbook of Mathematical Functions, National Bureau of Standards, §26.2, Normal Probability Function. — The explicit exercise law, §4, standard normal density.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real Gaussian density has mean zero and variance one."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.switchMass",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, B.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The exponential tilt multiplies Φ(d−c) with d = b−c."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.stdCdf",
+      "discipline": "econ-finance",
+      "canonical_reference": "M. Abramowitz and I. A. Stegun (eds.), Handbook of Mathematical Functions, National Bureau of Standards, §26.2, Normal Probability Function. — The explicit exercise law, §4, standard normal distribution function.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The CDF uses the same centred unit-variance probability law."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.switchCube",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, closed cube.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Three weak coordinate bounds implement the closed maximum-norm ball of radius 10⁻¹¹."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.switchD",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, parameter d.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The difference b−c is positive throughout the cube."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.switchC",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, parameter c.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Third coordinate of the same root."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.switchB",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, parameter b.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Second coordinate of the same root."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.exerciseLaw",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, distribution F.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "On [0,1] the argument is Ss. Both formulas at the switch agree and the value at one is one half."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.lateBoundary",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, inverse u(t).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "On [1,S] the largest point of the superlevel set is the inverse by strict decrease and bijectivity."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.lateTime",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, time t(u).",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The exponential integrates h from u up to a. The map decreases from S to one."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.switchA",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, parameter a.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "First coordinate of the selected root."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.lateRate",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, rate h.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The factor two multiplies the entire sum η + 1/η − u."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.tangencyRoot",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, root η.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The infimum selects the unique solution above one throughout the required interval."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.lateHorizon",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, horizon S.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "This is the value of the time map at zero and exceeds one."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.stopCDF",
+      "discipline": "econ-finance",
+      "canonical_reference": "G. Casella and R. L. Berger, Statistical Inference, Duxbury, 2nd ed., ch. 1, Probability Theory, on cumulative distribution functions. — The Gaussian problem, §2, distribution of the stop.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The finite threshold event includes equality and excludes infinity. The endpoint can therefore have cumulative mass below one."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The Gaussian problem, §2, admissible pair.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Variance is t at each time. A single almost-sure event enforces the sign at every time from the finite stop onward. The extra top value allows no stop."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.CalibratedMartingale",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work using the martingale convention in I. Karatzas and S. E. Shreve, Brownian Motion and Stochastic Calculus, Springer, 2nd ed., ch. 1 on filtrations, stopping times and martingales. — Filtered models with prescribed one-time laws, §1, model with prescribed one-time laws.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The model bundles a variable probability space and filtration with a martingale on the entire time interval. Cadlag paths hold almost surely. HasLaw fixes each marginal without imposing joint dynamics."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.UsualConditions",
+      "discipline": "econ-finance",
+      "canonical_reference": "I. Karatzas and S. E. Shreve, Brownian Motion and Stochastic Calculus, Springer, 2nd ed., ch. 1 on filtrations, stopping times and martingales. — Filtered models with prescribed one-time laws, §1, usual conditions.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The comparison with the right-continuous filtration forces right continuity. Every outer-null set belongs to each time sigma-algebra."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.gaussianSignSup",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The Gaussian problem, §2, Gaussian supremum.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The range varies the space, filtration, process and stopping time together. The maximum theorem supplies a greatest element."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.reward",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The Gaussian problem, §2, reward J.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "This is the probability integral of time left. At horizon one both a terminal stop and infinity earn zero."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.timeLeft",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The Gaussian problem, §2, time left.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The finite branch returns the positive part of the remaining time. Infinity returns zero."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.exerciseValue",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — The explicit exercise law, §4, value C.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The factor 1/S applies to both the normal density difference divided by 2d and the time-weighted integral."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.earlyExercise",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — American puts in fully calibrated models, §3, strictly in-the-money exercises.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Both inequalities are strict. A payoff tie or a maturity stop is excluded."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work using the American exercise convention in S. E. Shreve, Stochastic Calculus for Finance II: Continuous-Time Models, Springer, ch. 8 on American derivative securities. — American puts in fully calibrated models, §3, calibrated model and exercise strategy.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The strike equals initial spot. The process is nonnegative simultaneously over time almost surely. Exercise can occur at any stopping time through maturity. Only the one-time stock laws are fixed."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw",
+      "discipline": "econ-finance",
+      "canonical_reference": "S. E. Shreve, Stochastic Calculus for Finance II: Continuous-Time Models, Springer, ch. 5 on risk-neutral pricing and discounted stock prices. — American puts in fully calibrated models, §3, law of the discounted stock.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The normal pushforward uses volatility times the square root of time and the drift correction −σ²t/2. At time zero it is concentrated at K. This is marginal calibration."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.exerciseCDF",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — American puts in fully calibrated models, §3, counted exercise distribution.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The inclusive threshold τ ≤ Ts is intersected with the counted event. The resulting finite mass need not be one."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.premiumSup",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work — American puts in fully calibrated models, §3, largest premium.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The range includes every model and exercise strategy for the given parameters. Positive maturities have nonempty bounded gain ranges."
+    },
+    {
+      "decl": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.gain",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work using the discounted payoff in S. E. Shreve, Stochastic Calculus for Finance II: Continuous-Time Models, Springer, ch. 8 on American derivative securities. — American puts in fully calibrated models, §3, early exercise gain.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The stopped discounted put payoff and the terminal European payoff are integrated separately and subtracted in that order. This is a strategy gain before optimisation."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy",
+      "kind": "junk_value_api",
+      "justification": "The marginal field only evaluates the variance at indices in [0,S]. Conversion to a nonnegative real preserves t, including zero."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.mk",
+      "kind": "junk_value_api",
+      "justification": "The marginal field only evaluates the variance at indices in [0,S]. Conversion to a nonnegative real preserves t, including zero. The constructor carries exactly that indexed marginal."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.mk.inj",
+      "kind": "junk_value_api",
+      "justification": "The marginal field only evaluates the variance at indices in [0,S]. Conversion to a nonnegative real preserves t, including zero. Constructor injectivity adds no time arguments."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.mk.injEq",
+      "kind": "junk_value_api",
+      "justification": "The marginal field only evaluates the variance at indices in [0,S]. Conversion to a nonnegative real preserves t, including zero. The generated equality rule retains the same index type."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.rec",
+      "kind": "junk_value_api",
+      "justification": "The marginal field only evaluates the variance at indices in [0,S]. Conversion to a nonnegative real preserves t, including zero. Elimination preserves the time subtype."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.reward",
+      "kind": "junk_value_api",
+      "justification": "The marginal field only evaluates the variance at indices in [0,S]. Conversion to a nonnegative real preserves t, including zero. The stop is measurable and time left lies between zero and S, including at infinity. The integral is finite."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.GaussianSignStrategy.stopCDF",
+      "kind": "junk_value_api",
+      "justification": "The marginal field only evaluates the variance at indices in [0,S]. Conversion to a nonnegative real preserves t, including zero. The CDF measures a measurable finite threshold event under a probability law."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.StoppedPutModel.gain",
+      "kind": "junk_value_api",
+      "justification": "For positive parameters each payoff is bounded by K almost surely by nonnegativity. glue_gain_le proves integrability using stopped measurability and terminal integrability."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw",
+      "kind": "division_operator",
+      "justification": "The marginal is used only at t ≥ 0. Its square root at time zero gives the initial point mass. The drift divides by two."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.blackScholesLaw",
+      "kind": "junk_value_api",
+      "justification": "The marginal is used only at t ≥ 0. Its square root at time zero gives the initial point mass. The drift divides by two."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+      "kind": "division_operator",
+      "justification": "Positive r, K and T give rKT > 0 and K(1−exp(−rT)) > 0. Both limits approach from positive maturities and each sequence term has positive maturity. The endpoint mass uses the nonzero divisor two."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+      "kind": "junk_value_api",
+      "justification": "Maturities are positive. gain_le_premium bounds each gain by the supremum, so both square roots have nonnegative inputs. Continuity of F on the compact unit interval gives interval integrability."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law",
+      "kind": "nat_truncating_sub",
+      "justification": "The flagged subtraction is between a real premium ratio and the real Gaussian supremum. Only the sequence index has type Nat. All gaps and interest differences use real subtraction."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseLaw",
+      "kind": "division_operator",
+      "justification": "The early branch divides by √t only for 0 < t ≤ 1. Other inputs select the zero or inverse branch. The zero-time branch avoids evaluating the quotient."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseLaw",
+      "kind": "junk_value_api",
+      "justification": "The early branch divides by √t only for 0 < t ≤ 1. Other inputs select the zero or inverse branch. The zero-time branch avoids evaluating the quotient."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseValue",
+      "kind": "division_operator",
+      "justification": "The selected solution lies in the stated cube, where the lower bound on b exceeds the upper bound on c. Thus d = b−c is positive. The horizon exceeds one and the other numeric divisor is two. The time map is continuous on [0,a] by continuity of the integrated rate. Its product with the normal density is integrable there."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exerciseValue",
+      "kind": "junk_value_api",
+      "justification": "The selected solution lies in the stated cube, where the lower bound on b exceeds the upper bound on c. Thus d = b−c is positive. The horizon exceeds one and the other numeric divisor is two. The time map is continuous on [0,a] by continuity of the integrated rate. Its product with the normal density is integrable there."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined",
+      "kind": "division_operator",
+      "justification": "The early formula is quantified over (0,1], so √t is positive. S exceeds one for both scaled time formulas. The quadratic exponent and the final mass divide by two."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined",
+      "kind": "junk_value_api",
+      "justification": "The early formula is quantified over (0,1], so √t is positive. S exceeds one for both scaled time formulas. The quadratic exponent and the final mass divide by two."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussianSignSup",
+      "kind": "junk_value_api",
+      "justification": "IsGreatest in gaussian_optimal_value simultaneously supplies an attaining pair and an upper bound for the range."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussian_optimal_value",
+      "kind": "junk_value_api",
+      "justification": "Continuity of F on the compact unit interval gives interval integrability. The interval has increasing endpoints and the greatest element identifies its integral with C."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+      "kind": "division_operator",
+      "justification": "The marginal field only evaluates the variance at indices in [0,S]. Conversion to a nonnegative real preserves t, including zero. C3 bounds every reward by the explicit value. The square root and real powers have nonnegative bases and the exponent threshold divides by two."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+      "kind": "junk_value_api",
+      "justification": "The marginal field only evaluates the variance at indices in [0,S]. Conversion to a nonnegative real preserves t, including zero. C3 bounds every reward by the explicit value. The square root and real powers have nonnegative bases and the exponent threshold divides by two."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.lateBoundary",
+      "kind": "junk_value_api",
+      "justification": "For each t in [1,S] the bijection supplies a point of the defining set, bounded above by a. Strict decrease makes the inverse its maximum."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.lateRate",
+      "kind": "division_operator",
+      "justification": "The root theorem gives η(u) > 1 for all u in [0,a], so its reciprocal has positive denominator."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.lateTime",
+      "kind": "junk_value_api",
+      "justification": "The rate is continuous on [0,a]. Thus each interval from u to a in this domain has an integrable rate, including the zero-length case."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.premiumSup",
+      "kind": "junk_value_api",
+      "justification": "For every positive maturity put_nonempty supplies a model and premium_bddAbove bounds the range. The theorem takes limits only from above zero."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.switchCube",
+      "kind": "division_operator",
+      "justification": "The denominator is the positive real power 10 to the integer exponent 11. The bounds use exact real division."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.switchPoint",
+      "kind": "junk_value_api",
+      "justification": "The existence clause of switch_equations_unique_root rules out the centre fallback and the uniqueness clause identifies any chosen solution."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.switchResidual",
+      "kind": "division_operator",
+      "justification": "The selected solution lies in the stated cube, where the lower bound on b exceeds the upper bound on c. Thus d = b−c is positive. The remaining divisor is two."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.tangencyRoot",
+      "kind": "division_operator",
+      "justification": "For u in [0,a] the set is a singleton by the root theorem, bounded below by one. The exponent divides by the real number two."
+    },
+    {
+      "declaration": "AmericanPutPremiumCalibratedNearExpiry.tangencyRoot",
+      "kind": "junk_value_api",
+      "justification": "For u in [0,a] the set is a singleton by the root theorem, bounded below by one. The exponent divides by the real number two."
+    }
+  ]
+}

@@ -1,0 +1,1727 @@
+'AmericanPutPremiumCalibratedNearExpiry.switch_equations_unique_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussian_optimal_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.continuous_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.countable_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualG_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualG_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualG_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualG_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualRate_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualTerm_continuousAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualTerm_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualTerm_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualTerm_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualTerm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualTerm_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualV_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualV_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualV_kink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualV_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.dualV_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.hasDerivAt_dualV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.hasDerivAt_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.integrable_dualRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.integrable_dualTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.integral_dualRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.integral_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.integral_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.integral_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.max_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.measurable_dualG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.measurable_dualRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.rate_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.rate_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.rate_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.slope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.DualSlope.tail_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.ck_mem_midR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.ck_pos_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.ck_sqrt_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.hull_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.hull_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.neg_of_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.Has.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.big_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.big_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.cdfHalfLo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.cdfPtLo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.cdf_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_bisect_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_boxOk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_cD_pos' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_chordOk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_box_one' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_box_three' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_box_two' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_centre' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_chord_one' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_chord_two' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_edge' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_gap_corner' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_gap_early' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_gap_late' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_gap_mid' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_left' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_left_deriv' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_one' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_right' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_rise' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_slope' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_slope_late' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_tangent_left' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_tangent_mid' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_three' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_three_deriv' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_two' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_comp_xT' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_edgeOk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_edge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_frozenMass_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_frozenMoment_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_gNeg_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_gPos_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_gapGt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_gapOk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_gdLt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_grid_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_cA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_cB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_cC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_cD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_cK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_densI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_eI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_earlyMI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_earlyQI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_edgeR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_edgeZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_frozenS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_gArg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_gCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_gI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_gdI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_lineI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_massI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_momentI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_monoI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_mono_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_mono_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_pt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_xT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_xiI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_has_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_massOk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_mean_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_riseOk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_rowOk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_slopeOk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_sqrt_lo_pos' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.ck_tanOk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.expLo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.expNegLo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.expNeg_has' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.expPtLo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.exp_eq_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.floor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.hasDerivAt_cdf_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.hasDerivAt_oddSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.has_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.has_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.hornLo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.hornLo_pos' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.Iv.horn_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.le_cdfHalfHi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.le_cdfPtHi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.le_ceil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.le_expHi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.le_expNegHi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.le_expPtHi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.le_hornHi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.le_natDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.le_oddHi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.le_sqHi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.mul_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.natDiv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.oddFactorial_pos' depends on axioms: [propext, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.oddHorn_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.oddLo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.oddSum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.phi_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.reduced_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.sqLo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.sqLo_pos' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.sqrtHi_sq' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.sqrtLo_sq' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.square_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.unit_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Iv.unit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseChain.le_upcrossingsBefore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseChain.mono_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseChain.mono_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseChain.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.ae_mark_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.ae_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.ae_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.ae_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.hasLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.lt_or_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.martingale_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.measurableSet_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.measurable_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.measure_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.path_eq_condExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseData.usual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseRegular.exists_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseRegular.exists_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseRegular.isCadlag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseRegular.path_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RealiseRegular.tendsto_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RedistGood.convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RedistGood.convex_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RedistGood.convex_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RedistGood.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RedistGood.envelope_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RedistGood.hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RedistGood.moved_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RedistGood.pos_of_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RedistGood.zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.RedistGood.zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.abs_le_ivMag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.abstract_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.call_dirac_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.call_gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.call_gauss_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.call_loss_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.call_loss_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.call_loss_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.call_loss_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.check_Q_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.check_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.check_no_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.check_noncontact_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.check_noncontact_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.check_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.check_tangent_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.check_tangent_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.check_tangent_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.check_value_near_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_convexOn_earlyE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_density_le_of_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_density_mono_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyE_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyE_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyE_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyE_nonneg_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyE_nonpos_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyE_nonpos_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyE_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyE_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyG_ge_of_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyG_left_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyG_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyGap_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyGap_nonneg_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyM_left_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyM_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyQ_left_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyQ_mono_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyQ_nonneg_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyQ_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyQ_one_nonneg_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyQ_pos_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyQ_pos_box_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyQ_start_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_earlyQ_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_early_two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_frozenDensity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_frozenDensity_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_frozenS_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_hasDerivAt_earlyE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_hasDerivAt_earlyG_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_hasDerivAt_mul_gaussDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_hasDerivAt_one_sub_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.ck_sqrt_le_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.continuousOn_call_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.continuousOn_gaussDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.continuousOn_lossRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.continuous_frozenDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.continuous_gaussDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.continuous_stdCdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.continuous_stdPdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_continuousOn_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_continuousOn_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_continuous_frozenMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_continuous_gaussDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_continuous_stdCdf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_continuous_stdPdf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_frozenMass_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_gaussian_Ici' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_hasDerivAt_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_hasDerivAt_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_hasDerivAt_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_hasDerivAt_frozenMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_hasDerivAt_frozenMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_hasDerivAt_lowerEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_hasDerivAt_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_hasDerivAt_theta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_integral_dualG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_integral_frozenMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_integral_gaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_integral_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_integral_massLaw_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_integral_massLaw_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_integral_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_integral_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_lateBoundary_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_lateTime_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_lowerEdge_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_massLaw_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_massLaw_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_massLaw_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_massLaw_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_switchD_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_theta_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dual_upperEdge_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicAppend_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicAppend_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicAppend_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicChain_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicGrid_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicGrid_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicGrid_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicGrid_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicIndex_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicIndex_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicMark_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicMark_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicMarker_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicMarker_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicMarker_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicTimes_countable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicTimes_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicTrunc_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicTrunc_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicTrunc_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicTrunc_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadicTrunc_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_call_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_exists_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_exists_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_integrable_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_measurable_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_setIntegral_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_tendsto_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_tight_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_tight_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.dyadic_trunc_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.earlyM_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.earlyQ_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exerciseCDF_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exerciseLaw_eq_massLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exerciseLaw_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exerciseValue_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exerciseValue_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exists_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exists_dualSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exists_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exists_dyadicChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exists_edgeSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exists_primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.exists_redistribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.frozenDensity_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.frozenDensity_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.frozenMoment_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gain_le_premium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussDensity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussDensity_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussDensity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussDensity_le_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussDensity_lossPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussDensity_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gauss_optimiser' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gauss_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussianReal_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussianReal_eq_withDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gaussian_Iic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glueIx_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glueIx_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glueIx_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.gluePt_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glueTime_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glueTime_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glueTime_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_early_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_early_measurable'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_gain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_horizon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_layer_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_le_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_lip_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_loss_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_measurableSet_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_measurable_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_measurable_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_measurable_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_min_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_put_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_reward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_sampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_stop_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_stop_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_stopped_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_stopped_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_stopped_measurable'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_tau_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.glue_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_call_gauss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_call_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_div_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_earlyM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_earlyM_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_earlyQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_earlyQ_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_edge_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_frozenMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_frozenMass_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_frozenMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_frozenMoment_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_gaussDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_gaussDensity_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_lineMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_lossInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_lossRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_massLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_stdCdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_stdCdf_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivAt_stdPdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.hasDerivWithinAt_lowerEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.has_ivEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.has_ivMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.has_ivTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.has_rootCentreRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integrable_id_lossLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integrable_lossVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integrable_loss_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integrable_sq_lossLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integrable_sq_lossVar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integral_gaussDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integral_lossLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integral_loss_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integral_massLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integral_moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integral_mul_gaussDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.integral_sq_lossLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.interest_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.intervalIntegrable_gaussDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.intervalIntegrable_lossRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.isProbabilityMeasure_lossLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lateBoundary_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lateBoundary_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lateBoundary_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lateBoundary_strictAntiOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lateHorizon_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lateHorizon_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_boundary_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_boundary_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_boundary_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_continuous_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_cube_exp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_edgeSlope_monotoneOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_edgeSlope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_edgeSlope_switchA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_exists_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_gap_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_gap_one_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_gap_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_gap_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_gaussDensity_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_hasDerivAt_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_hasDerivAt_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_hasDerivAt_rootSlope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_hasDerivAt_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_hasDerivWithinAt_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_hasDerivWithinAt_massLaw_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_hasDerivWithinAt_massLaw_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_hasDerivWithinAt_upperEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_isInvertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_lipschitz_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_log_strictAntiOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_lowerEdge_slope_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_massLaw_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_massLaw_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_massRate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_massRate_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_mul_root_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_pdf_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_rate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_rate_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_rate_intervalIntegrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_deriv_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_mul_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_strictAntiOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_switchA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_root_zero_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_switchA_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_switchC_le_upperEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_switchC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_switchD_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_time_bijOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_time_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_time_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_time_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_time_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_time_strictAntiOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_time_strictAntiOn_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_time_switchA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_upperEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_upperEdge_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.late_zero_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lawsClose_gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lawsClose_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_cdf_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_cdf_tail_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_density_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_hasDerivAt_slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_intervalIntegrable_massRate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_lossSlope_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_loss_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_mul_cdf_neg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_near_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_pdf_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_pow_mul_exp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_slope_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_sq_mul_pdf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_sqrt_two_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_switchC_le_upperEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.laws_upperEdge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.le_gluePt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lineMass_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossInv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossInv_lossVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossLaw_Ici_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossLaw_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossLaw_eq_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossLaw_eq_withDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossLaw_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossLaw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossRate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossRate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossRate_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossVar_lossInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossVar_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossVar_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lossVar_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lowerEdge_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lowerEdge_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lowerEdge_lt_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lowerEdge_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lowerEdge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lowerEdge_strictAntiOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.lt_lossVar_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.massLaw_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.massLaw_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.massLaw_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.massLaw_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.massLaw_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.massLaw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.measurable_lossVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.mul_lossVar_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.premium_bddAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.premium_interest_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.premium_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.premium_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.premium_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_N_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_T_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_U_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_U_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_U_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_U_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_U_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_U_strike_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_U_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_Ioc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_call_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_call_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_call_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_mass_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_mass_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_time_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_alpha_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_call' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_call_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_call_incr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_mass_early' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_mass_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_moment_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_beta_time_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_call' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_call_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_call_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_call_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_call_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_cont_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_dens_le_gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_dens_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_dens_supp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_dens_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_early_edge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_edge_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_edge_ivt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_edge_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_edge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_edge_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_frozen_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gap_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gap_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gap_integral_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_call_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_call_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_call_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_id_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_int_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_le_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_sq_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_gauss_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_good_alpha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_good_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_good_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_good_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_horizon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_id_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_incr_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_int_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_int_call' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_integral_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_isFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_late_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_markFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_mass_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_ratio_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_step_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_step_early_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_step_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_step_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_step_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_step_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_tail_call' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_tail_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_tail_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_tangent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.primal_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putGain_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putGauss_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putLoss_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putLoss_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putMap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putPath_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putReindex_cadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putReindex_usual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putSampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putScale_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putStop_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putTimeLeft_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putTimeLeft_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putTimeLeft_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.putTimeLeft_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.put_gain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.put_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.put_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.put_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_ae_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_ae_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_ae_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_countable_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_dyadic_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_exists_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_exists_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_exists_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_exists_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_first_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_grid_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_grid_martingale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_grid_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_integrable_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_le_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_left_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_measurableSet_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_measurableSet_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_measurable_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_measurable_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_mul_measure_liminf_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_path_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_pullback_martingale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_right_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_right_neBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.realise_right_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redistMoved_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redistMoved_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_E_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_E_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_E_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_E_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_E_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_E_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_E_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_Q_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_Q_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_Q_sub'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_antitoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_antitoneOn'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_antitone_of_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_antitone_paste' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_c_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_continuousOn_E' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_continuousOn_gauss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_continuousOn_tan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_continuous_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_continuous_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_convexOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_convex_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_d_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_deficit_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_deficit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_deficit_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_deriv_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_deriv_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_edge_le_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_edge_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_edge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_edge_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_exists_of_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_gap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_gauss_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_gauss_int_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_gauss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_gauss_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_gauss_lt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_good_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_good_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_hasDerivAt_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_hasDerivAt_flux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_le_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_mono_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_mono_early'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_mono_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_no_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_right_no_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_sqrt_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_strict_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_tan_int_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_tan_int_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_tan_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_tangent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_touching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.redist_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.rootCentre_check' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.rootMap_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.rootMap_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.rootMap_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.rootMap_mapsTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.rootRow_one' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.rootRow_three' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.rootRow_two' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.rootSide_cube' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.root_deriv_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.root_deriv_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.root_deriv_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.root_deriv_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.root_has' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.root_has_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.root_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.root_row_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.root_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.setIntegral_loss_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.sharp_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.sharp_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.sharp_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.sharp_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.sharp_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.sharp_reward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.sqrt_lt_upperEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.sqrt_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdCdf_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdCdf_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdCdf_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdCdf_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdCdf_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdCdf_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdCdf_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdPdf_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdPdf_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdPdf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdPdf_loss_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdPdf_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.stdPdf_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenAvg_call_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenAvg_call_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenAvg_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenAvg_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenAvg_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenClamp_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenClamp_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenClamp_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenPre_call' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenPre_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenPre_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenPre_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenPre_isClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenPre_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenPre_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenPre_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenSet_intro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenSet_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenSet_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenSplit_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenSplit_isProbabilityMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenTail_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenTo_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenTo_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenW_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassenW_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_call_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_call_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_call_fn_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_call_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_call_tendsto_Ici' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_continuous_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_exists_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_int_call' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_int_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_integrable_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_kernel_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_lip_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_lip_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_of_trunc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_put_atBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_sqrt_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_sqrt_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_sqrt_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.strassen_trunc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.switchA_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.switchB_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.switchC_add_switchD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.switchC_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.switchC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.switchCentre_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.switchCube_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.switchD_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.switchD_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.switchPoint_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tangencyRoot_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tangency_at_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tangent_lowerEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_call_gauss_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_edge_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_frozenMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_frozenMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_gaussDensity_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_lineMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_sqrt_inv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_sqrt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_stdCdf_atBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_stdCdf_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.tendsto_stdCdf_div_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_ae_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_call' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_call_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_call_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_gauss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_measurable_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_measurable_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_rate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_supp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.trMap_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.transfer_call_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.transfer_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.transfer_loss_call_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.transfer_loss_sq_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperCap_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperCap_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperCap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperCap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperCap_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperConst_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperEdge_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperEdge_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperEdge_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperEdge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperFree_edge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperFree_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperGain_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperGain_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperMiss_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperRamp_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperRamp_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperRamp_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperRamp_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upperRamp_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_cap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_cap_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_convex_kink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_edge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_final_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_free_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_g_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_grid_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_grid_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_grid_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_horizon_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_integrable_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_integrable_kink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_integrable_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_integrable_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_intervalIntegrable_gauss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_large_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_lipschitz_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_lipschitz_kink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_mass_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_measurable_gauss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_stdCdf_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_stdPdf_le_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_tail_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_tail_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_terminal_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_upperSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_value_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_value_step'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.upper_value_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_J_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_U_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_U_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_V_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_Z_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_Z_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_Z_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_check_int' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.value_check_left' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.value_check_resP' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.value_check_resQ' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.value_check_right' does not depend on any axioms
+'AmericanPutPremiumCalibratedNearExpiry.value_check_size' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.value_check_sizeQ' depends on axioms: [propext]
+'AmericanPutPremiumCalibratedNearExpiry.value_den_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_den_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_den_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_den_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_den_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_den_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_den_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_early_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_eval_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_eval_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_eval_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_eval_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_half_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_half_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_int_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_int_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_kappa_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_pdf_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_pdf_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_pdf_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_rate_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_root_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_root_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_root_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_root_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_root_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_root_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_time_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_time_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.value_z_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.zero_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.blackScholesLaw_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.blackScholesLaw_ne_dirac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.blackScholesLaw_time_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.blackScholesLaw_volatility_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.calibratedMartingale_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.calibrated_upper_exercise_law_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.earlyExercise_maturity_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.earlyExercise_middlePut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.earlyExercise_middlePut_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.exerciseCDF_middlePut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.exerciseCDF_middlePut_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.exerciseLaw_switch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.exerciseLaw_switch_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.exerciseLaw_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.exerciseValue_lt_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.exerciseValue_ne_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.gain_constantPut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.gain_constantPut_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.gaussianSignStrategy_horizon_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.gaussianSignSup_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.gaussianSignSup_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.gaussian_maximiser_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.lateBoundary_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.lateBoundary_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.lateHorizon_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.lateRate_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.lateRate_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.lateTime_switchA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.lateTime_switchA_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.near_optimal_sequence_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.not_calibratedMartingale_dirac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.not_stop_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.not_stoppedPutModel_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.not_usualConditions_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.one_le_lateHorizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.premiumSup_horizon_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.premiumSup_horizon_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.reward_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.reward_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.stdCdf_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.stdCdf_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.stdPdf_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.stdPdf_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.stopCDF_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.stopCDF_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.stoppedPutModel_horizon_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.stoppedPutModel_one_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchA_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchA_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchB_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchB_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchC_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchC_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchCentre_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchCentre_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchCentre_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchD_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchD_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchMass_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchMass_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchPoint_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchPoint_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchResidual_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.switchResidual_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.tangencyRoot_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.tangencyRoot_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.timeLeft_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.timeLeft_quarter_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.timeLeft_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.usualConditions_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutPremiumCalibratedNearExpiry.Sanity.zero_not_mem_switchCube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

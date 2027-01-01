@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AmericanPutPremiumCalibratedNearExpiry.switch_equations_unique_root",
+    "AmericanPutPremiumCalibratedNearExpiry.exercise_law_well_defined",
+    "AmericanPutPremiumCalibratedNearExpiry.gaussian_optimal_value",
+    "AmericanPutPremiumCalibratedNearExpiry.gaussian_sharp_stability",
+    "AmericanPutPremiumCalibratedNearExpiry.calibrated_upper_exercise_law"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}
