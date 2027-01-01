@@ -1,0 +1,151 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "switch_root_unique_in_cube",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_slabs_have_room",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "call_test_positive_on_720_cells",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "value_between_the_printed_bounds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "more_than_half_in_the_first_tenth",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "fall_end": {
+      "auxiliary": false,
+      "key": "fall_end",
+      "note": "Threshold at time 1, the root eta(0).",
+      "ratio": null,
+      "raw": "1.585",
+      "tex": "1.585",
+      "word": null
+    },
+    "fall_start": {
+      "auxiliary": false,
+      "key": "fall_start",
+      "note": "Threshold at time 0 in the Gaussian problem.",
+      "ratio": null,
+      "raw": "0.178",
+      "tex": "0.178",
+      "word": null
+    },
+    "fall_switch": {
+      "auxiliary": false,
+      "key": "fall_switch",
+      "note": "Threshold at time 1/S.",
+      "ratio": null,
+      "raw": "0.708",
+      "tex": "0.708",
+      "word": null
+    },
+    "horizon": {
+      "auxiliary": false,
+      "key": "horizon",
+      "note": "Stretched horizon S.",
+      "ratio": null,
+      "raw": "3.7614",
+      "tex": "3.7614",
+      "word": null
+    },
+    "mean": {
+      "auxiliary": false,
+      "key": "mean",
+      "note": "Mean exercise time given early exercise.",
+      "ratio": null,
+      "raw": "0.1994",
+      "tex": "0.1994",
+      "word": null
+    },
+    "mean_percent": {
+      "auxiliary": false,
+      "key": "mean_percent",
+      "note": "The same mean in percent.",
+      "ratio": null,
+      "raw": "19.9",
+      "tex": "19.9",
+      "word": null
+    },
+    "premium_percent": {
+      "auxiliary": false,
+      "key": "premium_percent",
+      "note": "The constant C in percent.",
+      "ratio": null,
+      "raw": "40.03",
+      "tex": "40.03",
+      "word": null
+    },
+    "share_005": {
+      "auxiliary": false,
+      "key": "share_005",
+      "note": "Twice F at 0.05.",
+      "ratio": null,
+      "raw": "0.356",
+      "tex": "0.356",
+      "word": null
+    },
+    "share_01": {
+      "auxiliary": false,
+      "key": "share_01",
+      "note": "Twice F at 0.1.",
+      "ratio": null,
+      "raw": "0.517",
+      "tex": "0.517",
+      "word": null
+    },
+    "share_02": {
+      "auxiliary": false,
+      "key": "share_02",
+      "note": "Twice F at 0.2.",
+      "ratio": null,
+      "raw": "0.677",
+      "tex": "0.677",
+      "word": null
+    },
+    "share_05": {
+      "auxiliary": false,
+      "key": "share_05",
+      "note": "Twice F at 0.5.",
+      "ratio": null,
+      "raw": "0.869",
+      "tex": "0.869",
+      "word": null
+    },
+    "share_switch": {
+      "auxiliary": false,
+      "key": "share_switch",
+      "note": "Twice F at 1/S.",
+      "ratio": null,
+      "raw": "0.739",
+      "tex": "0.739",
+      "word": null
+    },
+    "switch": {
+      "auxiliary": false,
+      "key": "switch",
+      "note": "Relative time 1/S where the formulas meet.",
+      "ratio": null,
+      "raw": "0.2659",
+      "tex": "0.2659",
+      "word": null
+    }
+  }
+}
